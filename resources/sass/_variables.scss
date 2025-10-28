@@ -1,0 +1,81 @@
+// Body
+$body-bg: #ffffff;
+
+// Typography
+$font-family-sans-serif: 'Nunito', sans-serif;
+$font-size-base: 0.9rem;
+$line-height-base: 1.6;
+
+// Professional Color Palette
+$blue: #2c5aa0;
+$indigo: #4a4e8c;
+$purple: #6a4c93;
+$pink: #d23669;
+$red: #c53030;
+$orange: #dd6b20;
+$yellow: #d97706;
+$green: #059669;
+$teal: #0d9488;
+$cyan: #0891b2;
+
+// Primary Color Variations
+$primary: #059669;
+$primary-dark: #047857;
+$primary-light: #10b981;
+$primary-lighter: #a7f3d0;
+
+// Secondary Colors
+$secondary: #4a4e8c;
+$secondary-dark: #373a6d;
+$secondary-light: #6b6fbf;
+
+// Neutral Colors
+$gray-100: #f8fafc;
+$gray-200: #f1f5f9;
+$gray-300: #e2e8f0;
+$gray-400: #cbd5e1;
+$gray-500: #64748b;
+$gray-600: #475569;
+$gray-700: #334155;
+$gray-800: #1e293b;
+$gray-900: #0f172a;
+
+// Semantic Colors
+$success: #059669;
+$warning: #d97706;
+$danger: #c53030;
+$info: #0891b2;
+
+// Additional Professional Colors
+$accent: #7c3aed;
+$accent-dark: #6d28d9;
+$accent-light: #8b5cf6;
+
+// Theme Colors Map
+$theme-colors: (
+    "primary": $primary,
+    "secondary": $secondary,
+    "success": $success,
+    "info": $info,
+    "warning": $warning,
+    "danger": $danger,
+    "light": $gray-200,
+    "dark": $gray-800,
+    "accent": $accent
+);
+
+// Gradients
+$gradient-primary: linear-gradient(135deg, $primary, $accent);
+$gradient-secondary: linear-gradient(135deg, $secondary, $purple);
+$gradient-success: linear-gradient(135deg, $success, $teal);
+
+// Shadows
+$shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+$shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+$shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+$shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+// Border Radius
+$border-radius: 0.375rem;
+$border-radius-lg: 0.5rem;
+$border-radius-xl: 0.75rem;
