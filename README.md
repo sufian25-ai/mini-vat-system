@@ -11,8 +11,9 @@ A Laravel-based VAT management system for tracking products, purchases, sales, a
 - Reports and exports
 - User roles (Admin, Report Viewer)
 
-## Installation
-Clone the repository
+
+## 🧩 Installation
+```bash
 git clone https://github.com/sufian25-ai/mini-vat-system.git
 cd mini-vat-system
 composer install
@@ -22,7 +23,8 @@ php artisan key:generate
 php artisan migrate:fresh --seed
 npm run dev
 php artisan serve
-
+```
+Visit → http://127.0.0.1:8000
 
 ## Usage
 
