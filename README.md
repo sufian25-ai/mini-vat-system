@@ -12,13 +12,17 @@ A Laravel-based VAT management system for tracking products, purchases, sales, a
 - User roles (Admin, Report Viewer)
 
 ## Installation
+Clone the repository
+git clone https://github.com/sufian25-ai/mini-vat-system.git
+cd mini-vat-system
+composer install
+npm install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate:fresh --seed
+npm run dev
+php artisan serve
 
-1. Clone the repository
-2. Run `composer install`
-3. Copy `.env.example` to `.env` and configure your database
-4. Run `php artisan migrate`
-5. Run `php artisan db:seed` to seed sample data
-6. Run `php artisan serve`
 
 ## Usage
 
